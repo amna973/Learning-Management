@@ -1,0 +1,2 @@
+cmp,ss,,0
+com,ss,amna,222,0
